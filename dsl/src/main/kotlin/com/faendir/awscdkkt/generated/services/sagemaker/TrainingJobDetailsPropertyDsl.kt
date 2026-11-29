@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.sagemaker
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.services.sagemaker.CfnModelCard
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildTrainingJobDetailsProperty(initializer: @AwsCdkDsl CfnModelCard.TrainingJobDetailsProperty.Builder.() -> Unit = {}): CfnModelCard.TrainingJobDetailsProperty = CfnModelCard.TrainingJobDetailsProperty.Builder().apply(initializer).build()

@@ -1,19 +1,19 @@
 package com.faendir.awscdkkt.generated.services.waf
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.String
 import kotlin.Unit
 import software.amazon.awscdk.services.waf.CfnSizeConstraintSet
 import software.amazon.awscdk.services.waf.CfnSizeConstraintSetProps
 import software.constructs.Construct
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.cfnSizeConstraintSet(
   id: String,
   props: CfnSizeConstraintSetProps,
   initializer: @AwsCdkDsl CfnSizeConstraintSet.() -> Unit = {},
 ): CfnSizeConstraintSet = CfnSizeConstraintSet(this, id, props).apply(initializer)
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.buildCfnSizeConstraintSet(id: String, initializer: @AwsCdkDsl CfnSizeConstraintSet.Builder.() -> Unit = {}): CfnSizeConstraintSet = CfnSizeConstraintSet.Builder.create(this, id).apply(initializer).build()

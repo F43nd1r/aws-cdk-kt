@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.devopsagent
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.services.devopsagent.CfnService
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildRegisteredMCPServerDetailsProperty(initializer: @AwsCdkDsl CfnService.RegisteredMCPServerDetailsProperty.Builder.() -> Unit = {}): CfnService.RegisteredMCPServerDetailsProperty = CfnService.RegisteredMCPServerDetailsProperty.Builder().apply(initializer).build()

@@ -1,19 +1,19 @@
 package com.faendir.awscdkkt.generated.services.rds
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.String
 import kotlin.Unit
 import software.amazon.awscdk.services.rds.DatabaseProxy
 import software.amazon.awscdk.services.rds.DatabaseProxyProps
 import software.constructs.Construct
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.databaseProxy(
   id: String,
   props: DatabaseProxyProps,
   initializer: @AwsCdkDsl DatabaseProxy.() -> Unit = {},
 ): DatabaseProxy = DatabaseProxy(this, id, props).apply(initializer)
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.buildDatabaseProxy(id: String, initializer: @AwsCdkDsl DatabaseProxy.Builder.() -> Unit = {}): DatabaseProxy = DatabaseProxy.Builder.create(this, id).apply(initializer).build()

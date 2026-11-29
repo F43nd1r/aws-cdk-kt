@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.interfaces.odb
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.interfaces.odb.OdbNetworkReference
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildOdbNetworkReference(initializer: @AwsCdkDsl OdbNetworkReference.Builder.() -> Unit = {}): OdbNetworkReference = OdbNetworkReference.Builder().apply(initializer).build()

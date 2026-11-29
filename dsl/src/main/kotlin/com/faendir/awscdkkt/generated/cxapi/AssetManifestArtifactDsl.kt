@@ -1,13 +1,13 @@
 package com.faendir.awscdkkt.generated.cxapi
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.String
 import kotlin.Unit
 import software.amazon.awscdk.cxapi.AssetManifestArtifact
 import software.amazon.awscdk.cxapi.CloudAssembly
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildAssetManifestArtifact(
   assembly: CloudAssembly,
   name: String,

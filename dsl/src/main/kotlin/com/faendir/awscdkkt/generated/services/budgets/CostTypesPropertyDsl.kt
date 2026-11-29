@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.budgets
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.services.budgets.CfnBudget
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildCostTypesProperty(initializer: @AwsCdkDsl CfnBudget.CostTypesProperty.Builder.() -> Unit = {}): CfnBudget.CostTypesProperty = CfnBudget.CostTypesProperty.Builder().apply(initializer).build()

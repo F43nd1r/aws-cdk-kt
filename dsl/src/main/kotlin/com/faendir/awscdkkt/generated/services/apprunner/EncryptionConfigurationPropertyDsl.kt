@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.apprunner
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.services.apprunner.CfnService
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildEncryptionConfigurationProperty(initializer: @AwsCdkDsl CfnService.EncryptionConfigurationProperty.Builder.() -> Unit = {}): CfnService.EncryptionConfigurationProperty = CfnService.EncryptionConfigurationProperty.Builder().apply(initializer).build()

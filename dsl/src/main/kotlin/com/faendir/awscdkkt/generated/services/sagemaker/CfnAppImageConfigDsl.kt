@@ -1,19 +1,19 @@
 package com.faendir.awscdkkt.generated.services.sagemaker
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.String
 import kotlin.Unit
 import software.amazon.awscdk.services.sagemaker.CfnAppImageConfig
 import software.amazon.awscdk.services.sagemaker.CfnAppImageConfigProps
 import software.constructs.Construct
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.cfnAppImageConfig(
   id: String,
   props: CfnAppImageConfigProps,
   initializer: @AwsCdkDsl CfnAppImageConfig.() -> Unit = {},
 ): CfnAppImageConfig = CfnAppImageConfig(this, id, props).apply(initializer)
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.buildCfnAppImageConfig(id: String, initializer: @AwsCdkDsl CfnAppImageConfig.Builder.() -> Unit = {}): CfnAppImageConfig = CfnAppImageConfig.Builder.create(this, id).apply(initializer).build()

@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.iotsitewise
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.services.iotsitewise.CfnDataset
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildDatasetSourceProperty(initializer: @AwsCdkDsl CfnDataset.DatasetSourceProperty.Builder.() -> Unit = {}): CfnDataset.DatasetSourceProperty = CfnDataset.DatasetSourceProperty.Builder().apply(initializer).build()

@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.interfaces.pinpoint
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.interfaces.pinpoint.APNSVoipSandboxChannelReference
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildAPNSVoipSandboxChannelReference(initializer: @AwsCdkDsl APNSVoipSandboxChannelReference.Builder.() -> Unit = {}): APNSVoipSandboxChannelReference = APNSVoipSandboxChannelReference.Builder().apply(initializer).build()

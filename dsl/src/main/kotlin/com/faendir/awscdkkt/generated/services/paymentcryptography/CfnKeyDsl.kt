@@ -1,19 +1,19 @@
 package com.faendir.awscdkkt.generated.services.paymentcryptography
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.String
 import kotlin.Unit
 import software.amazon.awscdk.services.paymentcryptography.CfnKey
 import software.amazon.awscdk.services.paymentcryptography.CfnKeyProps
 import software.constructs.Construct
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.cfnKey(
   id: String,
   props: CfnKeyProps,
   initializer: @AwsCdkDsl CfnKey.() -> Unit = {},
 ): CfnKey = CfnKey(this, id, props).apply(initializer)
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.buildCfnKey(id: String, initializer: @AwsCdkDsl CfnKey.Builder.() -> Unit = {}): CfnKey = CfnKey.Builder.create(this, id).apply(initializer).build()

@@ -8,7 +8,7 @@ import io.github.enjoydambience.kotlinbard.*
 import software.amazon.jsii.Jsii
 import software.constructs.Construct
 import java.nio.file.Path
-import javax.annotation.Generated
+import javax.annotation.processing.Generated
 import kotlin.reflect.KClass
 import kotlin.reflect.KFunction
 import kotlin.reflect.KVisibility
@@ -115,7 +115,7 @@ private fun FileSpecBuilder.addDslFunction(kClass: KClass<*>, namePrefix: String
     if (kClass.hasAnnotation<java.lang.Deprecated>()) {
         addAnnotation(Deprecated::class) { addMember("message = %S", kClass.qualifiedName + " is deprecated in CDK.") }
     }
-    addAnnotation(Generated::class)
+    addAnnotation(Generated::class)  { addMember("%S", DSL_ANNOTATION)}
     returns(kClass)
 }
 

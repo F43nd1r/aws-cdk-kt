@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.apigateway
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.services.apigateway.MTLSConfig
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildMTLSConfig(initializer: @AwsCdkDsl MTLSConfig.Builder.() -> Unit = {}): MTLSConfig = MTLSConfig.Builder().apply(initializer).build()

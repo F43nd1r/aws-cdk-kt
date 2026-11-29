@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.servicediscovery
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.services.servicediscovery.HealthCheckCustomConfig
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildHealthCheckCustomConfig(initializer: @AwsCdkDsl HealthCheckCustomConfig.Builder.() -> Unit = {}): HealthCheckCustomConfig = HealthCheckCustomConfig.Builder().apply(initializer).build()

@@ -3,7 +3,7 @@
 package com.faendir.awscdkkt.generated.services.certificatemanager
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Deprecated
 import kotlin.String
 import kotlin.Suppress
@@ -13,7 +13,7 @@ import software.amazon.awscdk.services.certificatemanager.DnsValidatedCertificat
 import software.constructs.Construct
 
 @Deprecated(message = "software.amazon.awscdk.services.certificatemanager.DnsValidatedCertificate is deprecated in CDK.")
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.dnsValidatedCertificate(
   id: String,
   props: DnsValidatedCertificateProps,
@@ -21,5 +21,5 @@ public fun Construct.dnsValidatedCertificate(
 ): DnsValidatedCertificate = DnsValidatedCertificate(this, id, props).apply(initializer)
 
 @Deprecated(message = "software.amazon.awscdk.services.certificatemanager.DnsValidatedCertificate is deprecated in CDK.")
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.buildDnsValidatedCertificate(id: String, initializer: @AwsCdkDsl DnsValidatedCertificate.Builder.() -> Unit = {}): DnsValidatedCertificate = DnsValidatedCertificate.Builder.create(this, id).apply(initializer).build()

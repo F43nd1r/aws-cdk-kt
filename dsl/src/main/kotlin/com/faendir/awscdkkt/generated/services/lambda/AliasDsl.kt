@@ -1,19 +1,19 @@
 package com.faendir.awscdkkt.generated.services.lambda
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.String
 import kotlin.Unit
 import software.amazon.awscdk.services.lambda.Alias
 import software.amazon.awscdk.services.lambda.AliasProps
 import software.constructs.Construct
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.alias(
   id: String,
   props: AliasProps,
   initializer: @AwsCdkDsl Alias.() -> Unit = {},
 ): Alias = Alias(this, id, props).apply(initializer)
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.buildAlias(id: String, initializer: @AwsCdkDsl Alias.Builder.() -> Unit = {}): Alias = Alias.Builder.create(this, id).apply(initializer).build()

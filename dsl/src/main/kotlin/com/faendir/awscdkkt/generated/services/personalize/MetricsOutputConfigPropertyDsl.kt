@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.personalize
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.services.personalize.CfnMetricAttribution
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildMetricsOutputConfigProperty(initializer: @AwsCdkDsl CfnMetricAttribution.MetricsOutputConfigProperty.Builder.() -> Unit = {}): CfnMetricAttribution.MetricsOutputConfigProperty = CfnMetricAttribution.MetricsOutputConfigProperty.Builder().apply(initializer).build()

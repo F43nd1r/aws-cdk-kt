@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.config
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.services.config.CfnConfigRule
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildComplianceProperty(initializer: @AwsCdkDsl CfnConfigRule.ComplianceProperty.Builder.() -> Unit = {}): CfnConfigRule.ComplianceProperty = CfnConfigRule.ComplianceProperty.Builder().apply(initializer).build()

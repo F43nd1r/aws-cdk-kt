@@ -1,22 +1,22 @@
 package com.faendir.awscdkkt.generated
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.String
 import kotlin.Unit
 import software.amazon.awscdk.CfnPublicTypeVersion
 import software.amazon.awscdk.CfnPublicTypeVersionProps
 import software.constructs.Construct
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.cfnPublicTypeVersion(id: String, initializer: @AwsCdkDsl CfnPublicTypeVersion.() -> Unit = {}): CfnPublicTypeVersion = CfnPublicTypeVersion(this, id).apply(initializer)
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.cfnPublicTypeVersion(
   id: String,
   props: CfnPublicTypeVersionProps,
   initializer: @AwsCdkDsl CfnPublicTypeVersion.() -> Unit = {},
 ): CfnPublicTypeVersion = CfnPublicTypeVersion(this, id, props).apply(initializer)
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.buildCfnPublicTypeVersion(id: String, initializer: @AwsCdkDsl CfnPublicTypeVersion.Builder.() -> Unit = {}): CfnPublicTypeVersion = CfnPublicTypeVersion.Builder.create(this, id).apply(initializer).build()

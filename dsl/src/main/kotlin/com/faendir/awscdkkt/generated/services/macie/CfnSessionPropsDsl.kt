@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.macie
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.services.macie.CfnSessionProps
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildCfnSessionProps(initializer: @AwsCdkDsl CfnSessionProps.Builder.() -> Unit = {}): CfnSessionProps = CfnSessionProps.Builder().apply(initializer).build()

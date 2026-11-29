@@ -3,7 +3,7 @@
 package com.faendir.awscdkkt.generated.services.codedeploy
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Deprecated
 import kotlin.String
 import kotlin.Suppress
@@ -13,7 +13,7 @@ import software.amazon.awscdk.services.codedeploy.CustomLambdaDeploymentConfigPr
 import software.constructs.Construct
 
 @Deprecated(message = "software.amazon.awscdk.services.codedeploy.CustomLambdaDeploymentConfig is deprecated in CDK.")
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.customLambdaDeploymentConfig(
   id: String,
   props: CustomLambdaDeploymentConfigProps,
@@ -21,5 +21,5 @@ public fun Construct.customLambdaDeploymentConfig(
 ): CustomLambdaDeploymentConfig = CustomLambdaDeploymentConfig(this, id, props).apply(initializer)
 
 @Deprecated(message = "software.amazon.awscdk.services.codedeploy.CustomLambdaDeploymentConfig is deprecated in CDK.")
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.buildCustomLambdaDeploymentConfig(id: String, initializer: @AwsCdkDsl CustomLambdaDeploymentConfig.Builder.() -> Unit = {}): CustomLambdaDeploymentConfig = CustomLambdaDeploymentConfig.Builder.create(this, id).apply(initializer).build()

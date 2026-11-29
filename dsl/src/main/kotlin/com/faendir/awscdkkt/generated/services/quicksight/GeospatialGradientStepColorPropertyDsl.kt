@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.quicksight
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
-import software.amazon.awscdk.services.quicksight.CfnDashboard
+import software.amazon.awscdk.services.quicksight.CfnTemplate
 
-@Generated
-public fun buildGeospatialGradientStepColorProperty(initializer: @AwsCdkDsl CfnDashboard.GeospatialGradientStepColorProperty.Builder.() -> Unit = {}): CfnDashboard.GeospatialGradientStepColorProperty = CfnDashboard.GeospatialGradientStepColorProperty.Builder().apply(initializer).build()
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
+public fun buildGeospatialGradientStepColorProperty(initializer: @AwsCdkDsl CfnTemplate.GeospatialGradientStepColorProperty.Builder.() -> Unit = {}): CfnTemplate.GeospatialGradientStepColorProperty = CfnTemplate.GeospatialGradientStepColorProperty.Builder().apply(initializer).build()

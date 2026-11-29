@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.connect
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
-import software.amazon.awscdk.services.connect.CfnNotification
+import software.amazon.awscdk.services.connect.CfnRule
 
-@Generated
-public fun buildNotificationContentProperty(initializer: @AwsCdkDsl CfnNotification.NotificationContentProperty.Builder.() -> Unit = {}): CfnNotification.NotificationContentProperty = CfnNotification.NotificationContentProperty.Builder().apply(initializer).build()
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
+public fun buildNotificationContentProperty(initializer: @AwsCdkDsl CfnRule.NotificationContentProperty.Builder.() -> Unit = {}): CfnRule.NotificationContentProperty = CfnRule.NotificationContentProperty.Builder().apply(initializer).build()

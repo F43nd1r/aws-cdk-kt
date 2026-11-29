@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.quicksight
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
-import software.amazon.awscdk.services.quicksight.CfnTemplate
+import software.amazon.awscdk.services.quicksight.CfnTheme
 
-@Generated
-public fun buildFontWeightProperty(initializer: @AwsCdkDsl CfnTemplate.FontWeightProperty.Builder.() -> Unit = {}): CfnTemplate.FontWeightProperty = CfnTemplate.FontWeightProperty.Builder().apply(initializer).build()
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
+public fun buildFontWeightProperty(initializer: @AwsCdkDsl CfnTheme.FontWeightProperty.Builder.() -> Unit = {}): CfnTheme.FontWeightProperty = CfnTheme.FontWeightProperty.Builder().apply(initializer).build()

@@ -1,19 +1,19 @@
 package com.faendir.awscdkkt.generated.services.iam
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.String
 import kotlin.Unit
 import software.amazon.awscdk.services.iam.CfnUserToGroupAddition
 import software.amazon.awscdk.services.iam.CfnUserToGroupAdditionProps
 import software.constructs.Construct
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.cfnUserToGroupAddition(
   id: String,
   props: CfnUserToGroupAdditionProps,
   initializer: @AwsCdkDsl CfnUserToGroupAddition.() -> Unit = {},
 ): CfnUserToGroupAddition = CfnUserToGroupAddition(this, id, props).apply(initializer)
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.buildCfnUserToGroupAddition(id: String, initializer: @AwsCdkDsl CfnUserToGroupAddition.Builder.() -> Unit = {}): CfnUserToGroupAddition = CfnUserToGroupAddition.Builder.create(this, id).apply(initializer).build()

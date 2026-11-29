@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.interfaces.apigatewayv2
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.interfaces.apigatewayv2.ModelReference
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildModelReference(initializer: @AwsCdkDsl ModelReference.Builder.() -> Unit = {}): ModelReference = ModelReference.Builder().apply(initializer).build()

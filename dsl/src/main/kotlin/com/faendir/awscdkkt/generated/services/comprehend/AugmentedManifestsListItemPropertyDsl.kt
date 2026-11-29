@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.comprehend
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
-import software.amazon.awscdk.services.comprehend.CfnDocumentClassifier
+import software.amazon.awscdk.services.comprehend.CfnEntityRecognizer
 
-@Generated
-public fun buildAugmentedManifestsListItemProperty(initializer: @AwsCdkDsl CfnDocumentClassifier.AugmentedManifestsListItemProperty.Builder.() -> Unit = {}): CfnDocumentClassifier.AugmentedManifestsListItemProperty = CfnDocumentClassifier.AugmentedManifestsListItemProperty.Builder().apply(initializer).build()
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
+public fun buildAugmentedManifestsListItemProperty(initializer: @AwsCdkDsl CfnEntityRecognizer.AugmentedManifestsListItemProperty.Builder.() -> Unit = {}): CfnEntityRecognizer.AugmentedManifestsListItemProperty = CfnEntityRecognizer.AugmentedManifestsListItemProperty.Builder().apply(initializer).build()

@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.connect
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.services.connect.CfnSecurityProfile
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildGranularAccessControlConfigurationProperty(initializer: @AwsCdkDsl CfnSecurityProfile.GranularAccessControlConfigurationProperty.Builder.() -> Unit = {}): CfnSecurityProfile.GranularAccessControlConfigurationProperty = CfnSecurityProfile.GranularAccessControlConfigurationProperty.Builder().apply(initializer).build()

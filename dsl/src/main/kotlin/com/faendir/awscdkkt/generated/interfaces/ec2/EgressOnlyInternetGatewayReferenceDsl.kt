@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.interfaces.ec2
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.interfaces.ec2.EgressOnlyInternetGatewayReference
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildEgressOnlyInternetGatewayReference(initializer: @AwsCdkDsl EgressOnlyInternetGatewayReference.Builder.() -> Unit = {}): EgressOnlyInternetGatewayReference = EgressOnlyInternetGatewayReference.Builder().apply(initializer).build()

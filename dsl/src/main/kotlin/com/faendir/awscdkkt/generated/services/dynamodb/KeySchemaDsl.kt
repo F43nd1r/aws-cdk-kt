@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.dynamodb
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.services.dynamodb.KeySchema
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildKeySchema(initializer: @AwsCdkDsl KeySchema.Builder.() -> Unit = {}): KeySchema = KeySchema.Builder().apply(initializer).build()

@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.interfaces.gamelift
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.interfaces.gamelift.ContainerFleetReference
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildContainerFleetReference(initializer: @AwsCdkDsl ContainerFleetReference.Builder.() -> Unit = {}): ContainerFleetReference = ContainerFleetReference.Builder().apply(initializer).build()

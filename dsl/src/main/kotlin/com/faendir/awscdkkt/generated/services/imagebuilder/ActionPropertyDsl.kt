@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.imagebuilder
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.services.imagebuilder.CfnLifecyclePolicy
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildActionProperty(initializer: @AwsCdkDsl CfnLifecyclePolicy.ActionProperty.Builder.() -> Unit = {}): CfnLifecyclePolicy.ActionProperty = CfnLifecyclePolicy.ActionProperty.Builder().apply(initializer).build()

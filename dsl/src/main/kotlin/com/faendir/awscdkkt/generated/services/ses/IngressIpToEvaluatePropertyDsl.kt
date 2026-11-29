@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.ses
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.services.ses.CfnMailManagerTrafficPolicy
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildIngressIpToEvaluateProperty(initializer: @AwsCdkDsl CfnMailManagerTrafficPolicy.IngressIpToEvaluateProperty.Builder.() -> Unit = {}): CfnMailManagerTrafficPolicy.IngressIpToEvaluateProperty = CfnMailManagerTrafficPolicy.IngressIpToEvaluateProperty.Builder().apply(initializer).build()

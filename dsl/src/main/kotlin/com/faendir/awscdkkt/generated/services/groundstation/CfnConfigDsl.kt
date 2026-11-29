@@ -1,19 +1,19 @@
 package com.faendir.awscdkkt.generated.services.groundstation
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.String
 import kotlin.Unit
 import software.amazon.awscdk.services.groundstation.CfnConfig
 import software.amazon.awscdk.services.groundstation.CfnConfigProps
 import software.constructs.Construct
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.cfnConfig(
   id: String,
   props: CfnConfigProps,
   initializer: @AwsCdkDsl CfnConfig.() -> Unit = {},
 ): CfnConfig = CfnConfig(this, id, props).apply(initializer)
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.buildCfnConfig(id: String, initializer: @AwsCdkDsl CfnConfig.Builder.() -> Unit = {}): CfnConfig = CfnConfig.Builder.create(this, id).apply(initializer).build()

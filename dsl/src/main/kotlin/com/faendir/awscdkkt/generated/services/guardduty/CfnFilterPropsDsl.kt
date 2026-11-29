@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.guardduty
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.services.guardduty.CfnFilterProps
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildCfnFilterProps(initializer: @AwsCdkDsl CfnFilterProps.Builder.() -> Unit = {}): CfnFilterProps = CfnFilterProps.Builder().apply(initializer).build()

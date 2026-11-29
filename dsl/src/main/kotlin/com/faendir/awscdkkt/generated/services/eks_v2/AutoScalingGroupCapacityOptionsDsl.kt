@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.eks_v2
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.services.eks_v2.AutoScalingGroupCapacityOptions
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildAutoScalingGroupCapacityOptions(initializer: @AwsCdkDsl AutoScalingGroupCapacityOptions.Builder.() -> Unit = {}): AutoScalingGroupCapacityOptions = AutoScalingGroupCapacityOptions.Builder().apply(initializer).build()

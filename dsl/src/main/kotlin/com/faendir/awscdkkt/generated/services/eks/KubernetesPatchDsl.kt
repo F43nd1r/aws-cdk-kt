@@ -1,19 +1,19 @@
 package com.faendir.awscdkkt.generated.services.eks
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.String
 import kotlin.Unit
 import software.amazon.awscdk.services.eks.KubernetesPatch
 import software.amazon.awscdk.services.eks.KubernetesPatchProps
 import software.constructs.Construct
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.kubernetesPatch(
   id: String,
   props: KubernetesPatchProps,
   initializer: @AwsCdkDsl KubernetesPatch.() -> Unit = {},
 ): KubernetesPatch = KubernetesPatch(this, id, props).apply(initializer)
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.buildKubernetesPatch(id: String, initializer: @AwsCdkDsl KubernetesPatch.Builder.() -> Unit = {}): KubernetesPatch = KubernetesPatch.Builder.create(this, id).apply(initializer).build()

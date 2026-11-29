@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.agentregistry
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.services.agentregistry.CfnRegistryRecordProps
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildCfnRegistryRecordProps(initializer: @AwsCdkDsl CfnRegistryRecordProps.Builder.() -> Unit = {}): CfnRegistryRecordProps = CfnRegistryRecordProps.Builder().apply(initializer).build()

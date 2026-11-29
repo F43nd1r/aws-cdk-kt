@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.PolicyViolatingResource
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildPolicyViolatingResource(initializer: @AwsCdkDsl PolicyViolatingResource.Builder.() -> Unit = {}): PolicyViolatingResource = PolicyViolatingResource.Builder().apply(initializer).build()

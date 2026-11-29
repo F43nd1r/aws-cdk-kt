@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.quicksight
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
-import software.amazon.awscdk.services.quicksight.CfnDashboard
+import software.amazon.awscdk.services.quicksight.CfnTemplate
 
-@Generated
-public fun buildGridLayoutElementBackgroundStyleProperty(initializer: @AwsCdkDsl CfnDashboard.GridLayoutElementBackgroundStyleProperty.Builder.() -> Unit = {}): CfnDashboard.GridLayoutElementBackgroundStyleProperty = CfnDashboard.GridLayoutElementBackgroundStyleProperty.Builder().apply(initializer).build()
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
+public fun buildGridLayoutElementBackgroundStyleProperty(initializer: @AwsCdkDsl CfnTemplate.GridLayoutElementBackgroundStyleProperty.Builder.() -> Unit = {}): CfnTemplate.GridLayoutElementBackgroundStyleProperty = CfnTemplate.GridLayoutElementBackgroundStyleProperty.Builder().apply(initializer).build()

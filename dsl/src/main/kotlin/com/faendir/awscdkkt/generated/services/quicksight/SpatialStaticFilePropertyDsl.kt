@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.quicksight
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
-import software.amazon.awscdk.services.quicksight.CfnDashboard
+import software.amazon.awscdk.services.quicksight.CfnTemplate
 
-@Generated
-public fun buildSpatialStaticFileProperty(initializer: @AwsCdkDsl CfnDashboard.SpatialStaticFileProperty.Builder.() -> Unit = {}): CfnDashboard.SpatialStaticFileProperty = CfnDashboard.SpatialStaticFileProperty.Builder().apply(initializer).build()
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
+public fun buildSpatialStaticFileProperty(initializer: @AwsCdkDsl CfnTemplate.SpatialStaticFileProperty.Builder.() -> Unit = {}): CfnTemplate.SpatialStaticFileProperty = CfnTemplate.SpatialStaticFileProperty.Builder().apply(initializer).build()

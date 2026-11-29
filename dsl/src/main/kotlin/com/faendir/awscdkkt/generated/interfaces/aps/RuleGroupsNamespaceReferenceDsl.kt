@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.interfaces.aps
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.interfaces.aps.RuleGroupsNamespaceReference
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildRuleGroupsNamespaceReference(initializer: @AwsCdkDsl RuleGroupsNamespaceReference.Builder.() -> Unit = {}): RuleGroupsNamespaceReference = RuleGroupsNamespaceReference.Builder().apply(initializer).build()

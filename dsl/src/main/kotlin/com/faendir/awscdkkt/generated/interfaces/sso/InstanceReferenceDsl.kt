@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.interfaces.sso
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.interfaces.sso.InstanceReference
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildInstanceReference(initializer: @AwsCdkDsl InstanceReference.Builder.() -> Unit = {}): InstanceReference = InstanceReference.Builder().apply(initializer).build()

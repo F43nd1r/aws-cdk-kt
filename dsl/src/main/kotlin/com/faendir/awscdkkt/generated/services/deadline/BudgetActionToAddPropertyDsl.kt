@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.deadline
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.services.deadline.CfnBudget
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildBudgetActionToAddProperty(initializer: @AwsCdkDsl CfnBudget.BudgetActionToAddProperty.Builder.() -> Unit = {}): CfnBudget.BudgetActionToAddProperty = CfnBudget.BudgetActionToAddProperty.Builder().apply(initializer).build()

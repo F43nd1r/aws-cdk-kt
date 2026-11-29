@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.connect
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.services.connect.CfnDataTableAttribute
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildLockVersionProperty(initializer: @AwsCdkDsl CfnDataTableAttribute.LockVersionProperty.Builder.() -> Unit = {}): CfnDataTableAttribute.LockVersionProperty = CfnDataTableAttribute.LockVersionProperty.Builder().apply(initializer).build()

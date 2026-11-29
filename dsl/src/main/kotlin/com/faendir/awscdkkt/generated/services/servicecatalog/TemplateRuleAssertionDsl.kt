@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.servicecatalog
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.services.servicecatalog.TemplateRuleAssertion
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildTemplateRuleAssertion(initializer: @AwsCdkDsl TemplateRuleAssertion.Builder.() -> Unit = {}): TemplateRuleAssertion = TemplateRuleAssertion.Builder().apply(initializer).build()

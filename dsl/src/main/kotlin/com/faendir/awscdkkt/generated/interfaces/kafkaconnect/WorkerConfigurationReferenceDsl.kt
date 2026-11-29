@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.interfaces.kafkaconnect
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.interfaces.kafkaconnect.WorkerConfigurationReference
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildWorkerConfigurationReference(initializer: @AwsCdkDsl WorkerConfigurationReference.Builder.() -> Unit = {}): WorkerConfigurationReference = WorkerConfigurationReference.Builder().apply(initializer).build()

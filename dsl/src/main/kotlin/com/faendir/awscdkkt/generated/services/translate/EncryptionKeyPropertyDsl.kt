@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.translate
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
-import software.amazon.awscdk.services.translate.CfnParallelData
+import software.amazon.awscdk.services.translate.CfnTerminology
 
-@Generated
-public fun buildEncryptionKeyProperty(initializer: @AwsCdkDsl CfnParallelData.EncryptionKeyProperty.Builder.() -> Unit = {}): CfnParallelData.EncryptionKeyProperty = CfnParallelData.EncryptionKeyProperty.Builder().apply(initializer).build()
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
+public fun buildEncryptionKeyProperty(initializer: @AwsCdkDsl CfnTerminology.EncryptionKeyProperty.Builder.() -> Unit = {}): CfnTerminology.EncryptionKeyProperty = CfnTerminology.EncryptionKeyProperty.Builder().apply(initializer).build()
