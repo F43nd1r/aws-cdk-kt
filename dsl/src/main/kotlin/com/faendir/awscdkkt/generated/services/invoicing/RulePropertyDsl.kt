@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.invoicing
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.services.invoicing.CfnInvoiceUnit
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildRuleProperty(initializer: @AwsCdkDsl CfnInvoiceUnit.RuleProperty.Builder.() -> Unit = {}): CfnInvoiceUnit.RuleProperty = CfnInvoiceUnit.RuleProperty.Builder().apply(initializer).build()

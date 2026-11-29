@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.msk
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.services.msk.CfnServerlessClusterProps
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildCfnServerlessClusterProps(initializer: @AwsCdkDsl CfnServerlessClusterProps.Builder.() -> Unit = {}): CfnServerlessClusterProps = CfnServerlessClusterProps.Builder().apply(initializer).build()

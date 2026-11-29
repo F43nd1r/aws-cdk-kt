@@ -1,19 +1,19 @@
 package com.faendir.awscdkkt.generated.services.ssm
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.String
 import kotlin.Unit
 import software.amazon.awscdk.services.ssm.StringListParameter
 import software.amazon.awscdk.services.ssm.StringListParameterProps
 import software.constructs.Construct
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.stringListParameter(
   id: String,
   props: StringListParameterProps,
   initializer: @AwsCdkDsl StringListParameter.() -> Unit = {},
 ): StringListParameter = StringListParameter(this, id, props).apply(initializer)
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.buildStringListParameter(id: String, initializer: @AwsCdkDsl StringListParameter.Builder.() -> Unit = {}): StringListParameter = StringListParameter.Builder.create(this, id).apply(initializer).build()

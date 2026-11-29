@@ -1,19 +1,19 @@
 package com.faendir.awscdkkt.generated.services.elasticache
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.String
 import kotlin.Unit
 import software.amazon.awscdk.services.elasticache.CfnCacheCluster
 import software.amazon.awscdk.services.elasticache.CfnCacheClusterProps
 import software.constructs.Construct
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.cfnCacheCluster(
   id: String,
   props: CfnCacheClusterProps,
   initializer: @AwsCdkDsl CfnCacheCluster.() -> Unit = {},
 ): CfnCacheCluster = CfnCacheCluster(this, id, props).apply(initializer)
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.buildCfnCacheCluster(id: String, initializer: @AwsCdkDsl CfnCacheCluster.Builder.() -> Unit = {}): CfnCacheCluster = CfnCacheCluster.Builder.create(this, id).apply(initializer).build()

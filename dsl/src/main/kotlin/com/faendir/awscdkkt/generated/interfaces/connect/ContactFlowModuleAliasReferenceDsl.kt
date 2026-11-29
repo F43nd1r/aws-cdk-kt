@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.interfaces.connect
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.interfaces.connect.ContactFlowModuleAliasReference
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildContactFlowModuleAliasReference(initializer: @AwsCdkDsl ContactFlowModuleAliasReference.Builder.() -> Unit = {}): ContactFlowModuleAliasReference = ContactFlowModuleAliasReference.Builder().apply(initializer).build()

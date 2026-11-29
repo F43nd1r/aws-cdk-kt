@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.msk
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.services.msk.CfnBatchScramSecretProps
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildCfnBatchScramSecretProps(initializer: @AwsCdkDsl CfnBatchScramSecretProps.Builder.() -> Unit = {}): CfnBatchScramSecretProps = CfnBatchScramSecretProps.Builder().apply(initializer).build()

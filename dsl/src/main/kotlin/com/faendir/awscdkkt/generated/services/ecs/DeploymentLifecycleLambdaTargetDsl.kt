@@ -1,13 +1,13 @@
 package com.faendir.awscdkkt.generated.services.ecs
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.String
 import kotlin.Unit
 import software.amazon.awscdk.services.ecs.DeploymentLifecycleLambdaTarget
 import software.amazon.awscdk.services.lambda.IFunction
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildDeploymentLifecycleLambdaTarget(
   handler: IFunction,
   id: String,

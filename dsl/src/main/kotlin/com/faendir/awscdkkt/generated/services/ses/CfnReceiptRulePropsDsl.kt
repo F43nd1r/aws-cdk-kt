@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.ses
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.services.ses.CfnReceiptRuleProps
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildCfnReceiptRuleProps(initializer: @AwsCdkDsl CfnReceiptRuleProps.Builder.() -> Unit = {}): CfnReceiptRuleProps = CfnReceiptRuleProps.Builder().apply(initializer).build()

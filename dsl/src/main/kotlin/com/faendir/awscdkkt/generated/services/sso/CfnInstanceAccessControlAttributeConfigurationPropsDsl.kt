@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.sso
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.services.sso.CfnInstanceAccessControlAttributeConfigurationProps
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildCfnInstanceAccessControlAttributeConfigurationProps(initializer: @AwsCdkDsl CfnInstanceAccessControlAttributeConfigurationProps.Builder.() -> Unit = {}): CfnInstanceAccessControlAttributeConfigurationProps = CfnInstanceAccessControlAttributeConfigurationProps.Builder().apply(initializer).build()

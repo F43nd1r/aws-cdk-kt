@@ -1,19 +1,19 @@
 package com.faendir.awscdkkt.generated.services.lambda
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.String
 import kotlin.Unit
 import software.amazon.awscdk.services.lambda.CfnLayerVersion
 import software.amazon.awscdk.services.lambda.CfnLayerVersionProps
 import software.constructs.Construct
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.cfnLayerVersion(
   id: String,
   props: CfnLayerVersionProps,
   initializer: @AwsCdkDsl CfnLayerVersion.() -> Unit = {},
 ): CfnLayerVersion = CfnLayerVersion(this, id, props).apply(initializer)
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.buildCfnLayerVersion(id: String, initializer: @AwsCdkDsl CfnLayerVersion.Builder.() -> Unit = {}): CfnLayerVersion = CfnLayerVersion.Builder.create(this, id).apply(initializer).build()

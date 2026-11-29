@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.applicationsignals
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.services.applicationsignals.CfnGroupingConfiguration
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildGroupingAttributeDefinitionProperty(initializer: @AwsCdkDsl CfnGroupingConfiguration.GroupingAttributeDefinitionProperty.Builder.() -> Unit = {}): CfnGroupingConfiguration.GroupingAttributeDefinitionProperty = CfnGroupingConfiguration.GroupingAttributeDefinitionProperty.Builder().apply(initializer).build()

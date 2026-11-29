@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.greengrass
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.services.greengrass.CfnLoggerDefinitionVersionProps
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildCfnLoggerDefinitionVersionProps(initializer: @AwsCdkDsl CfnLoggerDefinitionVersionProps.Builder.() -> Unit = {}): CfnLoggerDefinitionVersionProps = CfnLoggerDefinitionVersionProps.Builder().apply(initializer).build()

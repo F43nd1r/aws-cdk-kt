@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.mediatailor
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
-import software.amazon.awscdk.services.mediatailor.CfnChannel
+import software.amazon.awscdk.services.mediatailor.CfnProgram
 
-@Generated
-public fun buildSlateSourceProperty(initializer: @AwsCdkDsl CfnChannel.SlateSourceProperty.Builder.() -> Unit = {}): CfnChannel.SlateSourceProperty = CfnChannel.SlateSourceProperty.Builder().apply(initializer).build()
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
+public fun buildSlateSourceProperty(initializer: @AwsCdkDsl CfnProgram.SlateSourceProperty.Builder.() -> Unit = {}): CfnProgram.SlateSourceProperty = CfnProgram.SlateSourceProperty.Builder().apply(initializer).build()

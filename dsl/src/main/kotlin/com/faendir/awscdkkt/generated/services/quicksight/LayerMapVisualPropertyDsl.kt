@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.quicksight
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
-import software.amazon.awscdk.services.quicksight.CfnDashboard
+import software.amazon.awscdk.services.quicksight.CfnTemplate
 
-@Generated
-public fun buildLayerMapVisualProperty(initializer: @AwsCdkDsl CfnDashboard.LayerMapVisualProperty.Builder.() -> Unit = {}): CfnDashboard.LayerMapVisualProperty = CfnDashboard.LayerMapVisualProperty.Builder().apply(initializer).build()
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
+public fun buildLayerMapVisualProperty(initializer: @AwsCdkDsl CfnTemplate.LayerMapVisualProperty.Builder.() -> Unit = {}): CfnTemplate.LayerMapVisualProperty = CfnTemplate.LayerMapVisualProperty.Builder().apply(initializer).build()

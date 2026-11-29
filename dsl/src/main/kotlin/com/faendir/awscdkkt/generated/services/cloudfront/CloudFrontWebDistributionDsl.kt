@@ -3,7 +3,7 @@
 package com.faendir.awscdkkt.generated.services.cloudfront
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Deprecated
 import kotlin.String
 import kotlin.Suppress
@@ -13,7 +13,7 @@ import software.amazon.awscdk.services.cloudfront.CloudFrontWebDistributionProps
 import software.constructs.Construct
 
 @Deprecated(message = "software.amazon.awscdk.services.cloudfront.CloudFrontWebDistribution is deprecated in CDK.")
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.cloudFrontWebDistribution(
   id: String,
   props: CloudFrontWebDistributionProps,
@@ -21,5 +21,5 @@ public fun Construct.cloudFrontWebDistribution(
 ): CloudFrontWebDistribution = CloudFrontWebDistribution(this, id, props).apply(initializer)
 
 @Deprecated(message = "software.amazon.awscdk.services.cloudfront.CloudFrontWebDistribution is deprecated in CDK.")
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.buildCloudFrontWebDistribution(id: String, initializer: @AwsCdkDsl CloudFrontWebDistribution.Builder.() -> Unit = {}): CloudFrontWebDistribution = CloudFrontWebDistribution.Builder.create(this, id).apply(initializer).build()

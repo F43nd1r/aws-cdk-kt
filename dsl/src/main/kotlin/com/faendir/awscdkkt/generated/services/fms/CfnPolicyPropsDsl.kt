@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.fms
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.services.fms.CfnPolicyProps
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildCfnPolicyProps(initializer: @AwsCdkDsl CfnPolicyProps.Builder.() -> Unit = {}): CfnPolicyProps = CfnPolicyProps.Builder().apply(initializer).build()

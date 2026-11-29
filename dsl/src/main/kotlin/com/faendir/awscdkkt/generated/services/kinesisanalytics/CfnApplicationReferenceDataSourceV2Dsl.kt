@@ -3,7 +3,7 @@
 package com.faendir.awscdkkt.generated.services.kinesisanalytics
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Deprecated
 import kotlin.String
 import kotlin.Suppress
@@ -13,7 +13,7 @@ import software.amazon.awscdk.services.kinesisanalytics.CfnApplicationReferenceD
 import software.constructs.Construct
 
 @Deprecated(message = "software.amazon.awscdk.services.kinesisanalytics.CfnApplicationReferenceDataSourceV2 is deprecated in CDK.")
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.cfnApplicationReferenceDataSourceV2(
   id: String,
   props: CfnApplicationReferenceDataSourceV2Props,
@@ -21,5 +21,5 @@ public fun Construct.cfnApplicationReferenceDataSourceV2(
 ): CfnApplicationReferenceDataSourceV2 = CfnApplicationReferenceDataSourceV2(this, id, props).apply(initializer)
 
 @Deprecated(message = "software.amazon.awscdk.services.kinesisanalytics.CfnApplicationReferenceDataSourceV2 is deprecated in CDK.")
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.buildCfnApplicationReferenceDataSourceV2(id: String, initializer: @AwsCdkDsl CfnApplicationReferenceDataSourceV2.Builder.() -> Unit = {}): CfnApplicationReferenceDataSourceV2 = CfnApplicationReferenceDataSourceV2.Builder.create(this, id).apply(initializer).build()

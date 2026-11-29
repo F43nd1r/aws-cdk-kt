@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.msk
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.services.msk.CfnConfiguration
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildLatestRevisionProperty(initializer: @AwsCdkDsl CfnConfiguration.LatestRevisionProperty.Builder.() -> Unit = {}): CfnConfiguration.LatestRevisionProperty = CfnConfiguration.LatestRevisionProperty.Builder().apply(initializer).build()

@@ -1,19 +1,19 @@
 package com.faendir.awscdkkt.generated.services.stepfunctions
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.String
 import kotlin.Unit
 import software.amazon.awscdk.services.stepfunctions.StateMachine
 import software.amazon.awscdk.services.stepfunctions.StateMachineProps
 import software.constructs.Construct
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.stateMachine(
   id: String,
   props: StateMachineProps,
   initializer: @AwsCdkDsl StateMachine.() -> Unit = {},
 ): StateMachine = StateMachine(this, id, props).apply(initializer)
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.buildStateMachine(id: String, initializer: @AwsCdkDsl StateMachine.Builder.() -> Unit = {}): StateMachine = StateMachine.Builder.create(this, id).apply(initializer).build()

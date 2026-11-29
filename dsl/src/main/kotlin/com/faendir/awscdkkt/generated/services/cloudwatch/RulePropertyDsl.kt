@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.cloudwatch
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
-import software.amazon.awscdk.services.cloudwatch.CfnAlarmMuteRule
+import software.amazon.awscdk.services.cloudwatch.CfnAlert
 
-@Generated
-public fun buildRuleProperty(initializer: @AwsCdkDsl CfnAlarmMuteRule.RuleProperty.Builder.() -> Unit = {}): CfnAlarmMuteRule.RuleProperty = CfnAlarmMuteRule.RuleProperty.Builder().apply(initializer).build()
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
+public fun buildRuleProperty(initializer: @AwsCdkDsl CfnAlert.RuleProperty.Builder.() -> Unit = {}): CfnAlert.RuleProperty = CfnAlert.RuleProperty.Builder().apply(initializer).build()

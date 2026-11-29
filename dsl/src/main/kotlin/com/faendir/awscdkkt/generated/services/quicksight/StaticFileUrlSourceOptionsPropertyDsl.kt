@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.quicksight
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
-import software.amazon.awscdk.services.quicksight.CfnDashboard
+import software.amazon.awscdk.services.quicksight.CfnTemplate
 
-@Generated
-public fun buildStaticFileUrlSourceOptionsProperty(initializer: @AwsCdkDsl CfnDashboard.StaticFileUrlSourceOptionsProperty.Builder.() -> Unit = {}): CfnDashboard.StaticFileUrlSourceOptionsProperty = CfnDashboard.StaticFileUrlSourceOptionsProperty.Builder().apply(initializer).build()
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
+public fun buildStaticFileUrlSourceOptionsProperty(initializer: @AwsCdkDsl CfnTemplate.StaticFileUrlSourceOptionsProperty.Builder.() -> Unit = {}): CfnTemplate.StaticFileUrlSourceOptionsProperty = CfnTemplate.StaticFileUrlSourceOptionsProperty.Builder().apply(initializer).build()

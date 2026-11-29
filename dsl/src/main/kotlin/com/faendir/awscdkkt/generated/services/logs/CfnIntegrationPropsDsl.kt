@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.logs
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.services.logs.CfnIntegrationProps
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildCfnIntegrationProps(initializer: @AwsCdkDsl CfnIntegrationProps.Builder.() -> Unit = {}): CfnIntegrationProps = CfnIntegrationProps.Builder().apply(initializer).build()

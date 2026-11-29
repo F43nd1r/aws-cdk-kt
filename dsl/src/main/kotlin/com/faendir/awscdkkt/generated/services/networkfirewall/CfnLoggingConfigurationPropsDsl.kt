@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.networkfirewall
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.services.networkfirewall.CfnLoggingConfigurationProps
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildCfnLoggingConfigurationProps(initializer: @AwsCdkDsl CfnLoggingConfigurationProps.Builder.() -> Unit = {}): CfnLoggingConfigurationProps = CfnLoggingConfigurationProps.Builder().apply(initializer).build()

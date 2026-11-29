@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.elasticloadbalancing
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.services.elasticloadbalancing.LoadBalancerProps
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildLoadBalancerProps(initializer: @AwsCdkDsl LoadBalancerProps.Builder.() -> Unit = {}): LoadBalancerProps = LoadBalancerProps.Builder().apply(initializer).build()

@@ -1,19 +1,19 @@
 package com.faendir.awscdkkt.generated.services.ses
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.String
 import kotlin.Unit
 import software.amazon.awscdk.services.ses.CfnConfigurationSetEventDestination
 import software.amazon.awscdk.services.ses.CfnConfigurationSetEventDestinationProps
 import software.constructs.Construct
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.cfnConfigurationSetEventDestination(
   id: String,
   props: CfnConfigurationSetEventDestinationProps,
   initializer: @AwsCdkDsl CfnConfigurationSetEventDestination.() -> Unit = {},
 ): CfnConfigurationSetEventDestination = CfnConfigurationSetEventDestination(this, id, props).apply(initializer)
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.buildCfnConfigurationSetEventDestination(id: String, initializer: @AwsCdkDsl CfnConfigurationSetEventDestination.Builder.() -> Unit = {}): CfnConfigurationSetEventDestination = CfnConfigurationSetEventDestination.Builder.create(this, id).apply(initializer).build()

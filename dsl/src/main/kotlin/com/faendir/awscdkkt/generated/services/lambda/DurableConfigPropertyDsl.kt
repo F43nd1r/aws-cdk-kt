@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.lambda
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.services.lambda.CfnFunction
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildDurableConfigProperty(initializer: @AwsCdkDsl CfnFunction.DurableConfigProperty.Builder.() -> Unit = {}): CfnFunction.DurableConfigProperty = CfnFunction.DurableConfigProperty.Builder().apply(initializer).build()

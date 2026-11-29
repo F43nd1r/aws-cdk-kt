@@ -1,22 +1,22 @@
 package com.faendir.awscdkkt.generated.services.kms
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.String
 import kotlin.Unit
 import software.amazon.awscdk.services.kms.Key
 import software.amazon.awscdk.services.kms.KeyProps
 import software.constructs.Construct
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.key(id: String, initializer: @AwsCdkDsl Key.() -> Unit = {}): Key = Key(this, id).apply(initializer)
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.key(
   id: String,
   props: KeyProps,
   initializer: @AwsCdkDsl Key.() -> Unit = {},
 ): Key = Key(this, id, props).apply(initializer)
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.buildKey(id: String, initializer: @AwsCdkDsl Key.Builder.() -> Unit = {}): Key = Key.Builder.create(this, id).apply(initializer).build()

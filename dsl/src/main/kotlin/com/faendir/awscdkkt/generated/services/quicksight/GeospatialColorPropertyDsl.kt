@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.quicksight
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
-import software.amazon.awscdk.services.quicksight.CfnDashboard
+import software.amazon.awscdk.services.quicksight.CfnTemplate
 
-@Generated
-public fun buildGeospatialColorProperty(initializer: @AwsCdkDsl CfnDashboard.GeospatialColorProperty.Builder.() -> Unit = {}): CfnDashboard.GeospatialColorProperty = CfnDashboard.GeospatialColorProperty.Builder().apply(initializer).build()
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
+public fun buildGeospatialColorProperty(initializer: @AwsCdkDsl CfnTemplate.GeospatialColorProperty.Builder.() -> Unit = {}): CfnTemplate.GeospatialColorProperty = CfnTemplate.GeospatialColorProperty.Builder().apply(initializer).build()

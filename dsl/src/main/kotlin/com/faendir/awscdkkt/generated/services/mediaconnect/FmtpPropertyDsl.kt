@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.mediaconnect
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
-import software.amazon.awscdk.services.mediaconnect.CfnFlow
+import software.amazon.awscdk.services.mediaconnect.CfnFlowMediaStream
 
-@Generated
-public fun buildFmtpProperty(initializer: @AwsCdkDsl CfnFlow.FmtpProperty.Builder.() -> Unit = {}): CfnFlow.FmtpProperty = CfnFlow.FmtpProperty.Builder().apply(initializer).build()
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
+public fun buildFmtpProperty(initializer: @AwsCdkDsl CfnFlowMediaStream.FmtpProperty.Builder.() -> Unit = {}): CfnFlowMediaStream.FmtpProperty = CfnFlowMediaStream.FmtpProperty.Builder().apply(initializer).build()

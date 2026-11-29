@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.interfaces.iotsitewise
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.interfaces.iotsitewise.DashboardReference
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildDashboardReference(initializer: @AwsCdkDsl DashboardReference.Builder.() -> Unit = {}): DashboardReference = DashboardReference.Builder().apply(initializer).build()

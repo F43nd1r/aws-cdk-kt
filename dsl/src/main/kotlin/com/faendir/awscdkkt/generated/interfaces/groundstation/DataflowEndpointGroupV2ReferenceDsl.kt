@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.interfaces.groundstation
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.interfaces.groundstation.DataflowEndpointGroupV2Reference
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildDataflowEndpointGroupV2Reference(initializer: @AwsCdkDsl DataflowEndpointGroupV2Reference.Builder.() -> Unit = {}): DataflowEndpointGroupV2Reference = DataflowEndpointGroupV2Reference.Builder().apply(initializer).build()

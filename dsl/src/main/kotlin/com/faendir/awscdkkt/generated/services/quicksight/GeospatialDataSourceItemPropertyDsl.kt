@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.quicksight
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
-import software.amazon.awscdk.services.quicksight.CfnDashboard
+import software.amazon.awscdk.services.quicksight.CfnTemplate
 
-@Generated
-public fun buildGeospatialDataSourceItemProperty(initializer: @AwsCdkDsl CfnDashboard.GeospatialDataSourceItemProperty.Builder.() -> Unit = {}): CfnDashboard.GeospatialDataSourceItemProperty = CfnDashboard.GeospatialDataSourceItemProperty.Builder().apply(initializer).build()
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
+public fun buildGeospatialDataSourceItemProperty(initializer: @AwsCdkDsl CfnTemplate.GeospatialDataSourceItemProperty.Builder.() -> Unit = {}): CfnTemplate.GeospatialDataSourceItemProperty = CfnTemplate.GeospatialDataSourceItemProperty.Builder().apply(initializer).build()

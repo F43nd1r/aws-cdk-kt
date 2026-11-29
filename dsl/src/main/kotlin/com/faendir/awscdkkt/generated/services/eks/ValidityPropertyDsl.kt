@@ -1,9 +1,9 @@
 package com.faendir.awscdkkt.generated.services.eks
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.Unit
 import software.amazon.awscdk.services.eks.CfnCertificateAuthority
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun buildValidityProperty(initializer: @AwsCdkDsl CfnCertificateAuthority.ValidityProperty.Builder.() -> Unit = {}): CfnCertificateAuthority.ValidityProperty = CfnCertificateAuthority.ValidityProperty.Builder().apply(initializer).build()

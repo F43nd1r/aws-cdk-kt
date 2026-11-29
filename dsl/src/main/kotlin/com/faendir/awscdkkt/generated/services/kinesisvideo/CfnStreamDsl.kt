@@ -1,22 +1,22 @@
 package com.faendir.awscdkkt.generated.services.kinesisvideo
 
 import com.faendir.awscdkkt.AwsCdkDsl
-import javax.`annotation`.Generated
+import javax.`annotation`.processing.Generated
 import kotlin.String
 import kotlin.Unit
 import software.amazon.awscdk.services.kinesisvideo.CfnStream
 import software.amazon.awscdk.services.kinesisvideo.CfnStreamProps
 import software.constructs.Construct
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.cfnStream(id: String, initializer: @AwsCdkDsl CfnStream.() -> Unit = {}): CfnStream = CfnStream(this, id).apply(initializer)
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.cfnStream(
   id: String,
   props: CfnStreamProps,
   initializer: @AwsCdkDsl CfnStream.() -> Unit = {},
 ): CfnStream = CfnStream(this, id, props).apply(initializer)
 
-@Generated
+@Generated("com.faendir.awscdkkt.AwsCdkDsl")
 public fun Construct.buildCfnStream(id: String, initializer: @AwsCdkDsl CfnStream.Builder.() -> Unit = {}): CfnStream = CfnStream.Builder.create(this, id).apply(initializer).build()
