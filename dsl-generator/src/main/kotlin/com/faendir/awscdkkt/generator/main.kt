@@ -30,10 +30,10 @@ val paranamer = CachingParanamer(BytecodeReadingParanamer())
 fun main(args: Array<String>) {
     val outputDirectory = Path.of(args[0])
     val cdkVersion = args[1]
-    ClassGraph().enableAnnotationInfo().acceptPackages(CDK_PACKAGE).scan().use { scanResult ->
+    ClassGraph().enableClasspath().enableNonSystemModules().enableClassInfo().enableAnnotationInfo().acceptPackages(CDK_PACKAGE).scan().use { scanResult ->
         scanResult.getClassesWithAnnotation(Jsii::class.java)
             .filter { it.packageName.startsWith(CDK_PACKAGE) }
-            .map { it.loadClass().kotlin }
+            .map { Class.forName(it.name, false, Thread.currentThread().contextClassLoader).kotlin }
             .forEach { kClass ->
                 val constructors = kClass.takeIf { !it.isAbstract && it.isSubclassOf(Construct::class) }?.findConstructors().orEmpty()
                 val builderConstructors = kClass.findBuilderConstructors()
