@@ -1,6 +1,6 @@
 [versions]
 kotlin = "2.5.0"
-dokka = "2.3.0"
+dokka = "2.3.1"
 kotlinPoet = "2.4.0"
 kotlinBard = "0.6.0"
 cdk = "2.278.0"
